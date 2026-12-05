@@ -1,1 +1,32 @@
-
+name: build-apk
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Giai nen
+        run: unzip -q ScreenTranslate.zip
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi
+      - run: cargo install cargo-ndk --locked
+      - name: Build loi Rust
+        working-directory: ScreenTranslate/rust
+        run: cargo ndk -t arm64-v8a -t armeabi-v7a -o ../app/src/main/jniLibs build --release
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.9
+      - name: Build APK
+        working-directory: ScreenTranslate
+        run: gradle assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ScreenTranslate-apk
+          path: ScreenTranslate/app/build/outputs/apk/debug/app-debug.apk
