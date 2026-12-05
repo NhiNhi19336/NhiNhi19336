@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Giai nen
         run: unzip -q ScreenTranslate.zip
-              - name: Sua Cargo
+      - name: Sua Cargo
         run: |
           sed -i 's/^ureq = "2"/ureq = { version = "2", features = ["json"] }/' ScreenTranslate/rust/Cargo.toml
       - uses: actions/setup-java@v4
