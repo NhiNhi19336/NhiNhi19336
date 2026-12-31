@@ -1,0 +1,9 @@
+[package]
+name = "may3"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+wasmtime = { version = "=52.0.1", default-features = false, features = ["cranelift","winch","pulley","runtime","std","gc","gc-drc","gc-null","gc-copying","stack-switching"] }
+[profile.release]
+debug = false
+opt-level = 1
