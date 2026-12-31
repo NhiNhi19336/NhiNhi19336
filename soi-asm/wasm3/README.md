@@ -16,13 +16,6 @@ node loi-co-y.js [số bài] [hạt] [mẫu tên]    gài lỗi để đo
 
 `ATX` = bản clone neutral-assembly, `MAY3` = nơi để máy (mặc định `~/w`). Thêm máy: viết `may-them.js` cạnh `may.js`.
 
-## Số đo (31/12/2026)
-
-- **Lỗi cố ý:** 17/17 bị bắt, 0 báo oan trên 500 bài. Hai lỗi hiếm nhất (`array.get_s`, `i31.get_u`) chỉ lộ ở 1 và 2 bài trong 500, nên chạy ít bài có thể lọt.
-- **Lỗi gài vào mã nguồn wasmtime:** 4/5 bị bắt (một cái lộ ra bằng treo máy). Cái còn lại chỉ làm rò bộ nhớ, so kết quả không thấy được.
-- **Đợt cuối:** 2 700 bài, không máy nào ra sai số: V8 16.2.70 và 16.2.97 (cả bản kiểm lỗi), JavaScriptCore trong Bun 1.5.0, wasmtime 52.0.1 (Cranelift, Pulley, ba bộ dọn rác). Đổi máy chạy mốc sang JavaScriptCore và wasmtime: vẫn khớp.
-- **Binaryen 134 và bản 30/12:** một lỗi ra số sai ở pass `gsi`, đã báo (WebAssembly/binaryen 9565). Bỏ pass đó (`BOQUA=gsi`) thì không lệch.
-
 ## Chưa kiểm
 
 - SpiderMonkey, WasmEdge, WAMR, GraalWasm, wasmi. Endive 1.3.1 chưa đọc được phần lớn bài.

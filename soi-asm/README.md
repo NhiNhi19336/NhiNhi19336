@@ -11,7 +11,7 @@ Nhiều máy cùng làm một việc rồi so: máy này đọc mã ra chữ, m�
 | Tệp | Việc |
 |---|---|
 | `soi-atx.js <x86\|arm64>` | @_x làm mốc: mã từ bảng số của `chip/`, mọi máy phải đọc và ghép lại đúng |
-| `soi-chu.js <x86\|nasm\|arm64\|riscv64> <hạt> [k]` | cùng một dòng, hai trình ghép, số ở mép (nhanh nhất, ra nhiều lỗi nhất) |
+| `soi-chu.js <x86\|nasm\|arm64\|riscv64> <hạt> [k]` | cùng một dòng, hai trình ghép, số ở mép |
 | `soi.js <chip> <hạt> <vòng> [cỡ] [--quet]` | sinh mã ngẫu nhiên, đọc, ghép lại, so |
 | `soi-nasm.js <hạt> <vòng> [--quet]` | NASM và ndisasm, XED phân xử |
 | `quet-he-thong.js <i/3>` | đi hết 233 472 lệnh hệ thống ARM64 |
@@ -23,14 +23,7 @@ Phần WebAssembly 3.0 nằm ở `wasm3/`.
 
 Công cụ nằm ở `~/a` (đổi bằng biến `ASM`); không gói lạ, chỉ Node.
 
-## Số đo (30/12/2026)
-
-- **Lỗi cố ý:** bắt 9/9 (4 trong Capstone, 5 trong NASM).
-- **Mốc @_x:** 342 dạng x86-64 và 135 dạng ARM64, 56 617 lệnh, 347 678 lượt ghép lại, 0 lệch, 0 báo oan. Dạng nhảy tới nhãn không nằm trong bài này.
-- **Cùng dòng chữ:** ARM64 40 596 dòng, lệch 9 (đều là lỗi thật hoặc mã chưa cấp). RISC-V 2 725 dòng, lệch 0. x86-64 68 928 dòng, lệch 47 (một lỗi thật của LLVM, còn lại là nhiễu tiền tố ở lệnh nhảy).
-- **ndisasm:** 28 448 lượt; 1 010 lệnh không đọc được, 1 293 đọc sai. Vá thử 5 chỗ thì còn 81 và 218.
-
 ## Chưa kiểm
 
-- Bản đang phát triển của binutils (máy chủ chặn), chip thật, ARM 32 bit, x86 chế độ 16/32 bit.
+- Bản đang phát triển của binutils, chip thật, ARM 32 bit, x86 chế độ 16/32 bit.
 - `gon.js` bỏ bằng luật viết tay, nên có thể bỏ nhầm; tệp kết quả gốc vẫn giữ đủ.
