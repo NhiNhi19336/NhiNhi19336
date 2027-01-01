@@ -8,7 +8,5 @@
 ! ----------------------------------------------------------------------@73 @32 @109 @105 @115 @115 @32 @121 @111 @117
 + ૮ • · • ა · ><(((º> — *cảm ơn đã, ghé thăm tớ nha.*
 # Built from home while caring for my grandma (broken leg) — busy, yet with enough quiet time to stay addicted to AI for fun...🫠🥲🤦‍♀️ Mệt ghê, nói mê nói sản=)) à ko có AI chắc cụt tay cụt chân quá, nhưng thích claude quá mấy ní=)).```
-
-
-
-l
+```ansi
+[0;35m 惠兒[0m
