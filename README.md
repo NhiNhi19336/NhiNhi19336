@@ -7,4 +7,4 @@
 - Không ngồi cày từng dòng code, không sa đà vào kỹ thuật rườm rà, chỉ ném ý tưởng hy vọng không nhận gạch đá vì tớ ham ngủ, thử nghiệm góc nhìn và biến mấy suy nghĩ lặt vặt thành công cụ chạy được thì chắc phải nhờ công sức của các cậu chứ tớ thì thua. À hơi tăng động nên không thể tập trung học code được, nên ở đây chắc chắn không có gì hay ho đâu.
 ! ----------------------------------------------------------------------@73 @32 @109 @105 @115 @115 @32 @121 @111 @117
 + ૮ • · • ა · ><(((º> — *cảm ơn đã, ghé thăm tớ nha.*
-Built from home while caring for my grandma (broken leg) — busy, yet with enough quiet time to stay addicted to AI for fun...🫠🥲🤦‍♀️ Mệt ghê, nói mê nói sản=)) à ko có AI chắc cụt tay cụt chân quá, nhưng thích claude quá mấy ní=)).
+# Built from home while caring for my grandma (broken leg) — busy, yet with enough quiet time to stay addicted to AI for fun...🫠🥲🤦‍♀️ Mệt ghê, nói mê nói sản=)) à ko có AI chắc cụt tay cụt chân quá, nhưng thích claude quá mấy ní=)).
