@@ -10,4 +10,4 @@
 # Built from home while caring for my grandma (broken leg) — busy, yet with enough quiet time to stay addicted to AI for fun...🫠🥲🤦‍♀️ Mệt ghê, nói mê nói sản=)) à ko có AI chắc cụt tay cụt chân quá, nhưng thích claude quá mấy ní=)).
 ```
 
-![惠兒🍀](https://img.shields.io/badge/-%E6%83%A0%E5%85%92%20%F0%9F%8D%80-7C6F9F?style=flat-square)
+![惠兒🍀](https://img.shields.io/badge/-%E6%83%A0%E5%85%92%20%F0%9F%8D%80-7C6F9F?style=flat-square) Come find me: `ltuenhi44 [at] gmail.com`
